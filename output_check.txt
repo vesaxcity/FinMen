@@ -1,0 +1,17 @@
+--- Cleaning Data ---
+Data Cleaned.
+
+--- Categorizing Spend ---
+        Date    Transaction_Description  Amount    Type       Category
+0 2026-01-09                    Netflix   12.92   Debit  Entertainment
+1 2026-01-23                       Uber   26.70   Debit      Transport
+2 2026-01-25                       Uber   35.07   Debit      Transport
+3 2025-11-22                    Spotify   15.05   Debit  Entertainment
+4 2025-12-03  Kent, Butler and Phillips  272.65  Credit          Other
+
+--- Monthly Burn Rate ---
+     Month    Amount
+0  2025-10   1766.68
+1  2025-11  22065.80
+2  2025-12  24417.02
+3  2026-01  22292.82

@@ -1,0 +1,501 @@
+Date,Transaction_Description,Amount,Type
+2026-01-09,Netflix,12.92,Debit
+2026-01-23,Uber,26.7,Debit
+2026-01-25,Uber,35.07,Debit
+2025-11-22,Spotify,15.05,Debit
+2025-12-03,"Kent, Butler and Phillips",272.65,Credit
+2025-11-08,Thomas-Romero,458.17,Credit
+2025-11-30,Target,189.76,Debit
+2025-12-21,Newman LLC,245.9,Debit
+2026-01-28,Netflix,9.24,Debit
+2026-01-05,"Davis, Lara and Lee",431.34,Debit
+2025-11-08,Uber,45.03,Debit
+2025-11-04,Spotify,10.49,Debit
+2026-01-15,Whole Foods,141.66,Debit
+2025-11-16,Target,61.83,Debit
+2025-12-23,Howard-Smith,437.53,Debit
+2025-11-25,Starbucks,23.56,Debit
+2025-10-31,Spotify,7.87,Debit
+2025-12-05,"Wheeler, Long and Daniels",388.33,Debit
+2025-12-09,Whole Foods,141.13,Debit
+2025-11-27,Miller Inc,60.59,Debit
+2025-11-08,Davis and Sons,246.95,Debit
+2025-12-22,Amazon,198.46,Debit
+2025-12-03,Amazon,37.37,Debit
+2026-01-11,Webster PLC,228.82,Debit
+2025-11-01,Starbucks,17.63,Debit
+2025-11-25,Whole Foods,150.8,Debit
+2026-01-03,Whole Foods,66.59,Debit
+2026-01-23,"Gibson, Smith and Taylor",241.58,Debit
+2025-11-25,Spotify,12.9,Debit
+2026-01-24,Netflix,18.53,Debit
+2025-12-24,Starbucks,18.38,Debit
+2025-12-22,Netflix,24.77,Debit
+2025-10-31,Santos LLC,389.58,Credit
+2025-12-27,"Hill, Jackson and Bowers",244.11,Credit
+2025-12-02,Franco LLC,470.26,Debit
+2025-12-27,"Bradshaw, Watson and Garcia",119.14,Credit
+2026-01-04,Netflix,19.43,Debit
+2026-01-12,Potter-Powell,231.57,Debit
+2025-12-27,Amazon,77.95,Debit
+2026-01-10,Amazon,37.11,Debit
+2025-12-28,Bauer Inc,126.3,Debit
+2026-01-01,Spotify,22.77,Debit
+2025-12-10,Whole Foods,186.12,Debit
+2025-12-20,Starbucks,12.33,Debit
+2025-12-09,Uber,32.88,Debit
+2025-11-20,Netflix,9.87,Debit
+2025-11-24,Whole Foods,73.83,Debit
+2026-01-03,Starbucks,7.41,Debit
+2026-01-26,Netflix,14.85,Debit
+2025-12-29,Wright Inc,338.41,Debit
+2025-11-12,Amazon,89.44,Debit
+2025-11-30,Sullivan-Wilson,430.96,Debit
+2026-01-10,Williams-Shea,496.12,Debit
+2025-11-30,"Woods, Garcia and Graham",54.19,Credit
+2026-01-06,Green-Roberts,77.07,Debit
+2025-11-08,Whole Foods,150.07,Debit
+2025-11-04,Greene-Briggs,418.86,Debit
+2026-01-21,Amazon,78.16,Debit
+2026-01-14,Starbucks,16.02,Debit
+2025-12-11,Amazon,188.18,Debit
+2026-01-21,Henry LLC,490.75,Credit
+2025-12-25,Wheeler Group,108.95,Debit
+2025-12-17,"Shaw, Jensen and Franklin",498.16,Debit
+2025-12-30,Spotify,11.4,Debit
+2026-01-15,Target,119.31,Debit
+2026-01-27,Uber,38.27,Debit
+2026-01-25,Starbucks,17.77,Debit
+2025-12-24,Knapp Ltd,51.8,Credit
+2025-11-02,"Rogers, Green and Valdez",302.44,Debit
+2025-11-02,Netflix,16.41,Debit
+2026-01-08,Bell Group,116.48,Debit
+2025-11-29,"Mason, Hall and Morrow",73.36,Debit
+2025-11-30,Uber,45.35,Debit
+2025-11-05,Chavez Group,202.64,Debit
+2026-01-10,Amazon,140.37,Debit
+2025-11-25,Netflix,9.47,Debit
+2025-11-12,Starbucks,23.01,Debit
+2025-11-06,Target,187.52,Debit
+2026-01-13,Starbucks,18.6,Debit
+2025-12-09,Whole Foods,94.24,Debit
+2025-11-04,Netflix,21.74,Debit
+2026-01-08,Spotify,18.69,Debit
+2025-11-16,Starbucks,20.04,Debit
+2025-12-01,Spotify,23.05,Debit
+2025-11-17,Spotify,23.68,Debit
+2026-01-24,Netflix,20.96,Debit
+2025-11-23,"Daniels, Harris and Payne",265.6,Debit
+2026-01-19,Starbucks,10.46,Debit
+2025-11-03,Olson Group,175.47,Debit
+2026-01-09,Starbucks,10.3,Debit
+2026-01-21,Starbucks,24.87,Debit
+2025-12-29,Target,34.57,Debit
+2026-01-01,Amazon,87.69,Debit
+2026-01-19,Amazon,133.32,Debit
+2025-11-07,Johnson-Bell,42.97,Debit
+2025-12-01,Netflix,5.81,Debit
+2026-01-08,Wagner-Cox,190.95,Credit
+2025-12-25,Whole Foods,153.3,Debit
+2026-01-06,Whole Foods,171.58,Debit
+2025-12-24,Starbucks,12.12,Debit
+2026-01-20,Amazon,137.72,Debit
+2025-11-19,"Young, Cantrell and Schultz",293.23,Debit
+2025-12-29,Target,121.35,Debit
+2025-12-07,Starbucks,9.45,Debit
+2026-01-11,Willis Inc,374.97,Debit
+2025-12-12,Ferguson-Rowe,207.39,Credit
+2025-11-08,Whole Foods,34.8,Debit
+2025-11-10,"Jones, Pace and Wilson",233.05,Debit
+2025-12-11,"Williams, Webb and Young",493.2,Debit
+2026-01-24,Whole Foods,196.74,Debit
+2025-12-28,"Herrera, Li and Castro",99.34,Debit
+2025-11-03,Whole Foods,184.63,Debit
+2025-11-14,Perez-Hoffman,326.18,Debit
+2025-11-02,Uber,29.18,Debit
+2025-11-30,"Burton, Taylor and Benson",69.17,Debit
+2025-11-15,Hernandez-Dunn,324.04,Debit
+2025-11-06,Starbucks,24.29,Debit
+2025-12-06,Pearson Group,334.13,Debit
+2026-01-17,Netflix,6.59,Debit
+2025-12-28,Schaefer-Sandoval,264.67,Debit
+2026-01-22,Uber,46.18,Debit
+2026-01-15,Uber,25.31,Debit
+2026-01-12,Spotify,14.37,Debit
+2026-01-13,Whole Foods,62.54,Debit
+2025-12-14,Whole Foods,122.41,Debit
+2025-11-09,Uber,28.47,Debit
+2025-11-14,Brown Ltd,335.72,Debit
+2025-11-24,Amazon,184.0,Debit
+2025-12-09,Olsen-Sanchez,499.68,Debit
+2025-11-21,Amazon,112.88,Debit
+2026-01-27,Whole Foods,129.95,Debit
+2025-12-24,"Barron, Whitney and Downs",114.68,Credit
+2026-01-15,Uber,15.13,Debit
+2025-11-20,Uber,39.11,Debit
+2025-12-28,Whole Foods,132.01,Debit
+2025-12-04,Moss Group,117.43,Debit
+2025-12-07,Amazon,146.1,Debit
+2025-12-17,Whole Foods,52.39,Debit
+2025-11-17,Whole Foods,180.31,Debit
+2025-12-31,"Murphy, Thomas and Holt",255.78,Debit
+2025-12-24,Whole Foods,136.12,Debit
+2025-12-15,Netflix,22.91,Debit
+2025-11-03,Target,47.92,Debit
+2025-10-31,Whole Foods,179.55,Debit
+2025-11-26,Whole Foods,153.18,Debit
+2025-10-31,Brown-Chapman,113.0,Credit
+2025-11-04,Target,162.55,Debit
+2026-01-10,Nelson-Fritz,11.03,Debit
+2026-01-11,Sutton Ltd,150.82,Debit
+2025-12-19,Morrison Group,364.67,Credit
+2025-11-19,"Anderson, Diaz and Ray",296.51,Credit
+2025-12-16,Uber,40.29,Debit
+2025-12-31,Wallace-Henderson,19.95,Debit
+2026-01-05,Jackson Inc,250.65,Debit
+2025-12-26,Whole Foods,75.55,Debit
+2025-12-08,Netflix,19.53,Debit
+2025-12-09,Bruce-Barnett,117.47,Debit
+2025-11-08,Rowe Inc,58.54,Debit
+2025-11-23,Gonzalez-Moore,47.28,Credit
+2025-11-23,Spotify,14.02,Debit
+2026-01-18,Spotify,14.65,Debit
+2025-11-03,Spotify,8.75,Debit
+2026-01-12,Adams Ltd,152.71,Debit
+2025-12-01,Target,31.12,Debit
+2026-01-26,Williams-Osborn,320.84,Credit
+2025-11-11,Spotify,11.31,Debit
+2025-11-22,Uber,49.2,Debit
+2025-12-04,Amazon,60.29,Debit
+2026-01-15,Reed PLC,184.4,Debit
+2025-12-05,Amazon,63.19,Debit
+2025-12-31,Target,72.53,Debit
+2025-12-17,Spotify,11.09,Debit
+2026-01-22,Amazon,39.26,Debit
+2025-11-09,Amazon,92.49,Debit
+2026-01-25,Whole Foods,43.25,Debit
+2025-12-19,Target,111.78,Debit
+2026-01-24,Starbucks,18.29,Debit
+2026-01-19,Spotify,24.9,Debit
+2026-01-02,Netflix,23.13,Debit
+2026-01-11,Uber,15.44,Debit
+2025-11-14,"Holden, Clark and Dennis",462.01,Debit
+2026-01-28,Netflix,13.25,Debit
+2025-12-03,"Sanders, Brooks and Stevens",197.78,Debit
+2025-11-08,"Savage, Hancock and Ramirez",418.61,Debit
+2025-11-20,Davis Ltd,418.17,Debit
+2025-12-04,Starbucks,15.62,Debit
+2026-01-20,"Sexton, Wallace and White",243.39,Debit
+2026-01-15,Netflix,5.46,Debit
+2025-11-01,"Thornton, Brown and Gonzalez",105.86,Debit
+2025-11-23,Robertson Ltd,177.19,Debit
+2025-12-14,Starbucks,20.12,Debit
+2025-11-06,Webb PLC,43.27,Debit
+2025-12-15,Starbucks,12.02,Debit
+2025-11-15,Uber,33.42,Debit
+2025-12-19,Starbucks,9.02,Debit
+2026-01-05,Uber,42.38,Debit
+2026-01-10,Bell Group,407.26,Debit
+2025-12-16,"Stafford, Wade and Cordova",132.33,Debit
+2026-01-06,"Henderson, Simpson and Bell",41.18,Debit
+2025-12-24,Spotify,22.95,Debit
+2025-12-10,"Lewis, Huff and Trevino",270.59,Debit
+2026-01-19,Target,48.92,Debit
+2025-12-01,Hayes LLC,330.66,Debit
+2025-12-29,Spotify,7.74,Debit
+2025-12-05,"Figueroa, Browning and Smith",28.67,Debit
+2025-12-25,Spotify,10.14,Debit
+2025-12-15,"Armstrong, Valdez and Calderon",180.93,Debit
+2026-01-05,Uber,46.23,Debit
+2026-01-18,Uber,45.79,Debit
+2025-12-05,Benson-Lewis,336.58,Debit
+2025-12-13,Netflix,10.58,Debit
+2026-01-10,Starbucks,5.73,Debit
+2026-01-20,Amazon,138.41,Debit
+2026-01-01,Spotify,8.34,Debit
+2025-12-27,Amazon,102.85,Debit
+2025-12-10,Uber,23.1,Debit
+2025-11-27,Starbucks,9.96,Debit
+2025-11-16,Molina LLC,275.03,Debit
+2025-12-08,"Whitaker, Steele and Curtis",370.33,Debit
+2025-12-19,"West, Alvarez and Conley",249.38,Debit
+2025-12-26,Shaw-Nguyen,95.33,Credit
+2025-12-13,Vazquez-Finley,438.62,Debit
+2026-01-07,Willis-Gregory,277.41,Debit
+2026-01-04,Uber,46.22,Debit
+2025-12-25,Chavez Ltd,196.45,Credit
+2025-11-15,Hughes Inc,62.11,Debit
+2025-11-11,Uber,46.84,Debit
+2025-12-28,Spotify,7.96,Debit
+2026-01-01,Ayala Group,362.87,Debit
+2025-12-20,Spotify,18.32,Debit
+2025-12-31,Spotify,16.65,Debit
+2025-11-15,"Zamora, Ayala and Mccarthy",195.18,Debit
+2025-12-28,"Schmitt, Christian and Hansen",89.44,Credit
+2025-12-04,West LLC,237.65,Credit
+2025-12-09,Starbucks,18.93,Debit
+2025-12-01,Starbucks,18.25,Debit
+2025-11-08,Starbucks,23.12,Debit
+2025-12-06,Simpson LLC,123.7,Debit
+2025-12-12,Whole Foods,98.82,Debit
+2025-11-27,Torres Group,357.27,Debit
+2026-01-12,Whole Foods,104.86,Debit
+2026-01-02,"Morgan, Erickson and Molina",413.65,Credit
+2025-11-08,Target,178.16,Debit
+2026-01-08,Spotify,15.66,Debit
+2025-12-21,Netflix,7.21,Debit
+2026-01-06,Graham Ltd,497.9,Debit
+2026-01-03,Watts Ltd,371.72,Credit
+2026-01-28,Spotify,20.54,Debit
+2025-11-16,Spotify,5.79,Debit
+2026-01-07,"Mills, Newman and West",288.92,Debit
+2025-12-20,Uber,21.6,Debit
+2025-11-01,Spotify,20.1,Debit
+2026-01-10,Target,168.31,Debit
+2025-11-02,Uber,46.15,Debit
+2025-12-01,Amazon,36.34,Debit
+2026-01-14,"Johnson, Green and Hanson",334.42,Credit
+2025-12-14,Clark Group,377.47,Credit
+2025-11-07,"Ross, Martinez and Johnson",494.06,Debit
+2025-12-07,Target,168.94,Debit
+2026-01-26,"Franco, Hudson and Sherman",201.31,Debit
+2025-11-30,Whole Foods,40.73,Debit
+2025-11-02,Netflix,5.89,Debit
+2025-12-26,Williams LLC,367.81,Credit
+2025-12-25,Spotify,16.45,Debit
+2025-11-10,Target,82.47,Debit
+2025-11-29,Starbucks,22.62,Debit
+2025-11-04,Netflix,22.29,Debit
+2025-11-05,Target,185.47,Debit
+2026-01-12,Willis Inc,464.11,Debit
+2025-11-07,Smith Group,234.81,Debit
+2025-11-18,Fields-Martinez,21.13,Debit
+2025-11-29,Amazon,46.65,Debit
+2025-11-20,"Scott, Jones and Coleman",421.26,Credit
+2025-12-26,Thomas PLC,370.29,Debit
+2026-01-12,Target,171.68,Debit
+2025-12-17,Starbucks,5.02,Debit
+2025-11-07,Spotify,18.32,Debit
+2025-12-23,Amazon,36.38,Debit
+2025-12-26,Whole Foods,57.44,Debit
+2025-12-17,Amazon,172.25,Debit
+2026-01-13,Starbucks,22.32,Debit
+2025-11-26,Brown PLC,179.71,Debit
+2026-01-12,Spotify,13.93,Debit
+2025-12-13,Target,51.41,Debit
+2025-11-19,Target,199.88,Debit
+2026-01-04,Myers Ltd,346.98,Credit
+2025-12-16,Baird-Anderson,23.43,Debit
+2026-01-02,Barnes LLC,494.39,Debit
+2025-12-12,Starbucks,20.21,Debit
+2025-12-03,"Brown, Williams and Lee",103.92,Debit
+2025-12-09,Netflix,17.9,Debit
+2026-01-25,Spotify,5.3,Debit
+2025-12-22,Baker-Ruiz,374.84,Debit
+2025-11-17,Uber,16.73,Debit
+2025-12-03,Uber,18.52,Debit
+2026-01-27,Whole Foods,131.45,Debit
+2026-01-25,White LLC,440.99,Debit
+2025-11-03,Spotify,21.03,Debit
+2025-11-26,"Soto, Marks and Reynolds",99.21,Debit
+2025-12-19,Gonzalez-Phillips,90.28,Debit
+2026-01-13,Netflix,10.32,Debit
+2025-12-21,Uber,21.11,Debit
+2025-12-30,Target,159.72,Debit
+2026-01-07,"Turner, Drake and Ibarra",31.83,Debit
+2025-11-29,"Cain, Harrell and Ferguson",485.97,Debit
+2025-11-19,Powell-Lindsey,18.09,Debit
+2026-01-05,Uber,25.65,Debit
+2025-12-30,Netflix,15.22,Debit
+2025-11-02,Mcdaniel-Savage,310.61,Debit
+2025-10-31,Jackson-Randolph,221.36,Debit
+2026-01-06,Uber,42.56,Debit
+2025-12-21,"Terry, Hicks and Clark",480.36,Debit
+2025-12-18,Whole Foods,71.16,Debit
+2025-11-13,Netflix,9.39,Debit
+2025-11-21,Spotify,11.0,Debit
+2026-01-12,Stewart-Ross,243.45,Debit
+2025-12-23,"Sellers, Butler and Bailey",18.71,Credit
+2025-11-26,Target,39.18,Debit
+2025-12-11,Whole Foods,82.98,Debit
+2026-01-18,Rios Group,435.87,Debit
+2025-12-26,Netflix,7.35,Debit
+2025-11-29,Gross-Glass,60.32,Debit
+2025-12-05,Target,148.02,Debit
+2026-01-22,Starbucks,18.54,Debit
+2025-11-24,"Hamilton, Bird and Mcneil",64.59,Credit
+2026-01-20,Spotify,6.22,Debit
+2025-11-03,Netflix,22.55,Debit
+2025-10-31,Atkinson-Garcia,455.12,Debit
+2025-12-21,Long-Walters,122.77,Debit
+2026-01-08,Spotify,17.55,Debit
+2026-01-15,Robinson LLC,474.31,Debit
+2026-01-23,Whole Foods,77.23,Debit
+2026-01-26,Starbucks,17.2,Debit
+2025-12-06,"Cruz, Day and Williams",28.42,Credit
+2026-01-02,Uber,24.15,Debit
+2026-01-25,Uber,48.6,Debit
+2025-12-23,Spotify,6.28,Debit
+2025-12-17,Barry-Huff,95.86,Credit
+2025-11-11,Target,97.49,Debit
+2025-12-03,"Martinez, King and Mitchell",107.51,Debit
+2025-12-26,Uber,42.97,Debit
+2026-01-14,Delgado-Parker,154.85,Debit
+2025-11-09,"Jones, Thomas and Pena",384.3,Debit
+2026-01-07,Netflix,22.82,Debit
+2025-10-31,"French, Chavez and Miller",309.35,Credit
+2026-01-24,Garcia-Simmons,471.81,Debit
+2026-01-14,Spotify,19.82,Debit
+2025-12-31,Uber,41.67,Debit
+2025-12-26,Suarez and Sons,146.5,Debit
+2025-11-03,Starbucks,6.45,Debit
+2025-12-18,Target,59.54,Debit
+2025-11-20,Target,57.54,Debit
+2025-12-28,Bennett-Cox,384.17,Debit
+2025-12-06,Netflix,15.16,Debit
+2025-12-25,Spotify,13.36,Debit
+2025-12-25,Brady Group,376.93,Debit
+2025-11-09,Starbucks,13.31,Debit
+2025-11-03,Target,159.21,Debit
+2025-12-11,Taylor LLC,487.58,Debit
+2026-01-08,Amazon,72.87,Debit
+2026-01-28,Uber,21.46,Debit
+2026-01-22,Amazon,125.43,Debit
+2025-12-13,Starbucks,10.85,Debit
+2025-12-12,Pierce-Hicks,469.73,Debit
+2025-12-20,Whole Foods,168.17,Debit
+2026-01-21,Miller Ltd,309.22,Debit
+2025-12-12,Starbucks,9.84,Debit
+2025-11-07,Netflix,23.6,Debit
+2025-11-07,Ramirez Ltd,237.39,Debit
+2025-12-03,Uber,21.2,Debit
+2025-12-05,Amazon,65.88,Debit
+2025-11-09,Guzman-Mathews,494.28,Credit
+2025-12-23,Amazon,54.64,Debit
+2026-01-21,Starbucks,9.64,Debit
+2026-01-09,"Moon, Lewis and Deleon",391.91,Debit
+2026-01-07,Moore-Maldonado,491.83,Debit
+2025-11-15,Target,126.96,Debit
+2025-11-12,Spotify,13.78,Debit
+2026-01-21,Amazon,94.57,Debit
+2025-12-11,Uber,26.14,Debit
+2026-01-11,Moore-Ramirez,418.75,Debit
+2026-01-21,Amazon,185.5,Debit
+2025-12-21,Bowen-Griffin,415.73,Debit
+2025-11-06,"Robinson, Walker and Parker",104.3,Debit
+2025-11-19,Target,92.55,Debit
+2026-01-10,Hill-Smith,109.98,Credit
+2026-01-11,Target,154.12,Debit
+2025-11-02,Uber,32.37,Debit
+2025-11-04,Hart PLC,298.03,Credit
+2025-11-18,Williams Group,61.97,Debit
+2025-12-01,"Gonzalez, Carter and Moran",377.04,Debit
+2025-12-31,Mccann-Castro,300.05,Debit
+2025-11-14,Spotify,15.39,Debit
+2025-11-18,Spotify,11.34,Debit
+2025-11-06,Bennett Ltd,480.65,Debit
+2025-12-31,Uber,28.77,Debit
+2025-11-14,Uber,20.58,Debit
+2026-01-19,Uber,28.69,Debit
+2025-11-20,Target,163.81,Debit
+2025-11-30,Uber,18.29,Debit
+2026-01-22,Netflix,8.73,Debit
+2026-01-01,Starbucks,9.79,Debit
+2026-01-23,Taylor-Yates,350.76,Debit
+2025-11-23,Netflix,12.73,Debit
+2025-12-28,Amazon,33.44,Debit
+2025-11-22,Target,180.61,Debit
+2025-12-31,Target,192.72,Debit
+2025-12-05,Starbucks,13.54,Debit
+2026-01-03,Wade and Sons,464.43,Debit
+2026-01-02,"Sanchez, Brown and Kelly",119.96,Debit
+2026-01-18,Starbucks,7.56,Debit
+2026-01-26,Amazon,144.12,Debit
+2025-12-10,"Cole, Martin and Lewis",127.25,Debit
+2025-12-29,Uber,25.96,Debit
+2026-01-19,"Lucas, Green and Waller",219.67,Debit
+2026-01-05,Netflix,13.59,Debit
+2025-12-05,Rich-Davidson,45.91,Credit
+2026-01-20,Netflix,9.45,Debit
+2025-11-14,Starbucks,20.13,Debit
+2025-11-25,Netflix,23.12,Debit
+2026-01-23,Netflix,6.64,Debit
+2025-11-28,Roberts-Stanley,138.37,Credit
+2025-11-24,Johnson PLC,158.18,Debit
+2026-01-06,Target,78.6,Debit
+2026-01-07,Mclaughlin Ltd,105.11,Debit
+2025-11-07,"Mcgee, Glass and Adams",363.76,Debit
+2026-01-19,Uber,27.47,Debit
+2025-12-05,"Bennett, Bowers and Rojas",201.32,Debit
+2025-12-30,Amazon,164.27,Debit
+2025-12-21,Uber,45.98,Debit
+2025-12-17,Calhoun-Allen,337.12,Debit
+2025-11-15,Amazon,94.95,Debit
+2025-12-09,"Stevenson, Kim and Marks",283.96,Credit
+2025-11-14,Brown-Swanson,128.16,Debit
+2025-12-31,Bruce PLC,360.1,Debit
+2026-01-28,Spotify,16.02,Debit
+2025-11-23,Target,130.38,Debit
+2025-12-02,Spotify,7.7,Debit
+2025-11-29,Spotify,18.85,Debit
+2026-01-12,"Hall, Campbell and Parker",463.28,Debit
+2026-01-23,Spotify,19.67,Debit
+2025-11-21,Johnson Ltd,345.82,Debit
+2025-11-19,Carter Group,276.11,Debit
+2026-01-13,Starbucks,17.6,Debit
+2025-12-01,"Whitehead, Fuentes and Garcia",124.83,Debit
+2025-12-06,Spotify,12.39,Debit
+2025-11-29,Amazon,92.79,Debit
+2025-11-05,Amazon,197.58,Debit
+2025-12-10,Willis-Anderson,408.28,Debit
+2026-01-27,Mccall Ltd,419.16,Debit
+2025-12-17,Stewart and Sons,20.76,Debit
+2026-01-20,Netflix,8.6,Debit
+2025-11-16,Target,40.45,Debit
+2026-01-08,Thompson-Glass,420.71,Debit
+2025-11-19,"Archer, Nunez and Davis",346.17,Credit
+2025-10-31,Whole Foods,90.85,Debit
+2025-12-27,Netflix,18.07,Debit
+2026-01-14,Rodriguez-Maxwell,273.44,Debit
+2025-12-25,Target,108.45,Debit
+2025-12-21,Andrews-Cruz,424.97,Debit
+2025-12-28,Spotify,6.17,Debit
+2025-11-27,Starbucks,24.78,Debit
+2025-12-24,Whole Foods,173.12,Debit
+2025-12-17,Whole Foods,90.79,Debit
+2026-01-02,Campbell-Holmes,193.01,Credit
+2025-12-18,Amazon,48.47,Debit
+2026-01-14,Thomas Inc,133.27,Debit
+2025-12-01,Spotify,9.21,Debit
+2025-11-07,Martin PLC,135.52,Credit
+2025-11-18,Uber,49.07,Debit
+2025-11-23,Amazon,116.69,Debit
+2025-11-23,"Gardner, Martin and Rogers",77.49,Credit
+2025-11-17,"Bradley, Salazar and Moreno",492.8,Debit
+2026-01-20,Boone LLC,84.84,Debit
+2026-01-23,Santos-Gaines,291.35,Debit
+2026-01-06,Simon Ltd,378.85,Credit
+2025-11-01,Mcgee-Pham,389.42,Debit
+2026-01-20,Harrison Inc,377.73,Credit
+2025-11-11,Young-Bell,265.09,Debit
+2025-11-17,Smith Ltd,486.71,Credit
+2025-12-29,"Nichols, Hernandez and Farrell",244.28,Debit
+2026-01-26,Amazon,92.98,Debit
+2025-11-04,Uber,43.03,Debit
+2025-12-08,Uber,43.16,Debit
+2025-11-06,Target,187.13,Debit
+2025-11-03,Uber,41.93,Debit
+2025-11-27,Long Ltd,174.76,Debit
+2025-11-16,Netflix,8.49,Debit
+2025-12-02,Amazon,104.92,Debit
+2025-11-03,Uber,20.97,Debit
+2025-11-02,"Brandt, Price and Stafford",226.06,Credit
+2025-11-04,"Mckee, Barnes and Herrera",469.35,Debit
+2026-01-15,"Carroll, Koch and Baker",426.84,Debit
+2025-12-06,Spotify,21.78,Debit
+2026-01-22,Amazon,88.16,Debit
+2025-12-08,Ryan-Harrison,498.54,Debit
+2025-12-01,Ho PLC,477.34,Debit
+2025-12-01,Hamilton-Bishop,161.51,Debit
+2026-01-25,Whole Foods,141.2,Debit
+2025-11-28,Target,92.07,Debit
